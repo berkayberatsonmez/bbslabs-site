@@ -1,0 +1,342 @@
+{
+ "surum": 1,
+ "ac": "v3/baglantilar.py tarafından üretilir; elle düzenlenmez",
+ "turler": [
+  "ig_bio",
+  "yt_kanal",
+  "tt_profil",
+  "ig_yorum",
+  "yt_yorum"
+ ],
+ "markalar": {
+  "pythia": {
+   "paket": "com.ruyatabircisi.ai",
+   "durum": "yayinda",
+   "app_store_id": "6760260260",
+   "android": {
+    "ig_bio": {
+     "url": "https://play.google.com/store/apps/details?id=com.ruyatabircisi.ai&referrer=utm_source%3Dinstagram%26utm_medium%3Dbio%26utm_campaign%3Dpythia_profile",
+     "utm_source": "instagram",
+     "utm_medium": "bio",
+     "utm_campaign": "pythia_profile"
+    },
+    "yt_kanal": {
+     "url": "https://play.google.com/store/apps/details?id=com.ruyatabircisi.ai&referrer=utm_source%3Dyoutube%26utm_medium%3Dkanal%26utm_campaign%3Dpythia_profile",
+     "utm_source": "youtube",
+     "utm_medium": "kanal",
+     "utm_campaign": "pythia_profile"
+    },
+    "tt_profil": {
+     "url": "https://play.google.com/store/apps/details?id=com.ruyatabircisi.ai&referrer=utm_source%3Dtiktok%26utm_medium%3Dprofil%26utm_campaign%3Dpythia_profile",
+     "utm_source": "tiktok",
+     "utm_medium": "profil",
+     "utm_campaign": "pythia_profile"
+    },
+    "ig_yorum": {
+     "url": "https://play.google.com/store/apps/details?id=com.ruyatabircisi.ai&referrer=utm_source%3Dinstagram%26utm_medium%3Dyorum%26utm_campaign%3Dpythia_yorum",
+     "utm_source": "instagram",
+     "utm_medium": "yorum",
+     "utm_campaign": "pythia_yorum"
+    },
+    "yt_yorum": {
+     "url": "https://play.google.com/store/apps/details?id=com.ruyatabircisi.ai&referrer=utm_source%3Dyoutube%26utm_medium%3Dyorum%26utm_campaign%3Dpythia_yorum",
+     "utm_source": "youtube",
+     "utm_medium": "yorum",
+     "utm_campaign": "pythia_yorum"
+    }
+   },
+   "ios": {
+    "ig_bio": {
+     "url": null,
+     "ct": "pythia_profile_ig",
+     "not": "pt_bos(App_Store_Connect_saglayici_jetonu_girilince_uretilir)"
+    },
+    "yt_kanal": {
+     "url": null,
+     "ct": "pythia_profile_yt",
+     "not": "pt_bos(App_Store_Connect_saglayici_jetonu_girilince_uretilir)"
+    },
+    "tt_profil": {
+     "url": null,
+     "ct": "pythia_profile_tt",
+     "not": "pt_bos(App_Store_Connect_saglayici_jetonu_girilince_uretilir)"
+    },
+    "ig_yorum": {
+     "url": null,
+     "ct": "pythia_yorum_ig",
+     "not": "pt_bos(App_Store_Connect_saglayici_jetonu_girilince_uretilir)"
+    },
+    "yt_yorum": {
+     "url": null,
+     "ct": "pythia_yorum_yt",
+     "not": "pt_bos(App_Store_Connect_saglayici_jetonu_girilince_uretilir)"
+    }
+   }
+  },
+  "conveyor": {
+   "paket": "com.bbs.parcelperfect",
+   "durum": "yayinda",
+   "app_store_id": "6795193298",
+   "android": {
+    "ig_bio": {
+     "url": "https://play.google.com/store/apps/details?id=com.bbs.parcelperfect&referrer=utm_source%3Dinstagram%26utm_medium%3Dbio%26utm_campaign%3Dconveyor_profile",
+     "utm_source": "instagram",
+     "utm_medium": "bio",
+     "utm_campaign": "conveyor_profile"
+    },
+    "yt_kanal": {
+     "url": "https://play.google.com/store/apps/details?id=com.bbs.parcelperfect&referrer=utm_source%3Dyoutube%26utm_medium%3Dkanal%26utm_campaign%3Dconveyor_profile",
+     "utm_source": "youtube",
+     "utm_medium": "kanal",
+     "utm_campaign": "conveyor_profile"
+    },
+    "tt_profil": {
+     "url": "https://play.google.com/store/apps/details?id=com.bbs.parcelperfect&referrer=utm_source%3Dtiktok%26utm_medium%3Dprofil%26utm_campaign%3Dconveyor_profile",
+     "utm_source": "tiktok",
+     "utm_medium": "profil",
+     "utm_campaign": "conveyor_profile"
+    },
+    "ig_yorum": {
+     "url": "https://play.google.com/store/apps/details?id=com.bbs.parcelperfect&referrer=utm_source%3Dinstagram%26utm_medium%3Dyorum%26utm_campaign%3Dconveyor_yorum",
+     "utm_source": "instagram",
+     "utm_medium": "yorum",
+     "utm_campaign": "conveyor_yorum"
+    },
+    "yt_yorum": {
+     "url": "https://play.google.com/store/apps/details?id=com.bbs.parcelperfect&referrer=utm_source%3Dyoutube%26utm_medium%3Dyorum%26utm_campaign%3Dconveyor_yorum",
+     "utm_source": "youtube",
+     "utm_medium": "yorum",
+     "utm_campaign": "conveyor_yorum"
+    }
+   },
+   "ios": {
+    "ig_bio": {
+     "url": null,
+     "ct": "conveyor_profile_ig",
+     "not": "pt_bos(App_Store_Connect_saglayici_jetonu_girilince_uretilir)"
+    },
+    "yt_kanal": {
+     "url": null,
+     "ct": "conveyor_profile_yt",
+     "not": "pt_bos(App_Store_Connect_saglayici_jetonu_girilince_uretilir)"
+    },
+    "tt_profil": {
+     "url": null,
+     "ct": "conveyor_profile_tt",
+     "not": "pt_bos(App_Store_Connect_saglayici_jetonu_girilince_uretilir)"
+    },
+    "ig_yorum": {
+     "url": null,
+     "ct": "conveyor_yorum_ig",
+     "not": "pt_bos(App_Store_Connect_saglayici_jetonu_girilince_uretilir)"
+    },
+    "yt_yorum": {
+     "url": null,
+     "ct": "conveyor_yorum_yt",
+     "not": "pt_bos(App_Store_Connect_saglayici_jetonu_girilince_uretilir)"
+    }
+   }
+  },
+  "etut": {
+   "paket": "com.bbs.etut",
+   "durum": "yayinda",
+   "app_store_id": null,
+   "android": {
+    "ig_bio": {
+     "url": "https://play.google.com/store/apps/details?id=com.bbs.etut&referrer=utm_source%3Dinstagram%26utm_medium%3Dbio%26utm_campaign%3Detut_profile",
+     "utm_source": "instagram",
+     "utm_medium": "bio",
+     "utm_campaign": "etut_profile"
+    },
+    "yt_kanal": {
+     "url": "https://play.google.com/store/apps/details?id=com.bbs.etut&referrer=utm_source%3Dyoutube%26utm_medium%3Dkanal%26utm_campaign%3Detut_profile",
+     "utm_source": "youtube",
+     "utm_medium": "kanal",
+     "utm_campaign": "etut_profile"
+    },
+    "tt_profil": {
+     "url": "https://play.google.com/store/apps/details?id=com.bbs.etut&referrer=utm_source%3Dtiktok%26utm_medium%3Dprofil%26utm_campaign%3Detut_profile",
+     "utm_source": "tiktok",
+     "utm_medium": "profil",
+     "utm_campaign": "etut_profile"
+    },
+    "ig_yorum": {
+     "url": "https://play.google.com/store/apps/details?id=com.bbs.etut&referrer=utm_source%3Dinstagram%26utm_medium%3Dyorum%26utm_campaign%3Detut_yorum",
+     "utm_source": "instagram",
+     "utm_medium": "yorum",
+     "utm_campaign": "etut_yorum"
+    },
+    "yt_yorum": {
+     "url": "https://play.google.com/store/apps/details?id=com.bbs.etut&referrer=utm_source%3Dyoutube%26utm_medium%3Dyorum%26utm_campaign%3Detut_yorum",
+     "utm_source": "youtube",
+     "utm_medium": "yorum",
+     "utm_campaign": "etut_yorum"
+    }
+   },
+   "ios": {
+    "ig_bio": {
+     "url": null,
+     "ct": "etut_profile_ig",
+     "not": "app_store_kimligi_yok(depolarda_ve_herkese_acik_sayfalarda_bulunamadi)"
+    },
+    "yt_kanal": {
+     "url": null,
+     "ct": "etut_profile_yt",
+     "not": "app_store_kimligi_yok(depolarda_ve_herkese_acik_sayfalarda_bulunamadi)"
+    },
+    "tt_profil": {
+     "url": null,
+     "ct": "etut_profile_tt",
+     "not": "app_store_kimligi_yok(depolarda_ve_herkese_acik_sayfalarda_bulunamadi)"
+    },
+    "ig_yorum": {
+     "url": null,
+     "ct": "etut_yorum_ig",
+     "not": "app_store_kimligi_yok(depolarda_ve_herkese_acik_sayfalarda_bulunamadi)"
+    },
+    "yt_yorum": {
+     "url": null,
+     "ct": "etut_yorum_yt",
+     "not": "app_store_kimligi_yok(depolarda_ve_herkese_acik_sayfalarda_bulunamadi)"
+    }
+   }
+  },
+  "koprublok": {
+   "paket": "com.bbs.koprublok",
+   "durum": "yayinda",
+   "app_store_id": null,
+   "android": {
+    "ig_bio": {
+     "url": "https://play.google.com/store/apps/details?id=com.bbs.koprublok&referrer=utm_source%3Dinstagram%26utm_medium%3Dbio%26utm_campaign%3Dkoprublok_profile",
+     "utm_source": "instagram",
+     "utm_medium": "bio",
+     "utm_campaign": "koprublok_profile"
+    },
+    "yt_kanal": {
+     "url": "https://play.google.com/store/apps/details?id=com.bbs.koprublok&referrer=utm_source%3Dyoutube%26utm_medium%3Dkanal%26utm_campaign%3Dkoprublok_profile",
+     "utm_source": "youtube",
+     "utm_medium": "kanal",
+     "utm_campaign": "koprublok_profile"
+    },
+    "tt_profil": {
+     "url": "https://play.google.com/store/apps/details?id=com.bbs.koprublok&referrer=utm_source%3Dtiktok%26utm_medium%3Dprofil%26utm_campaign%3Dkoprublok_profile",
+     "utm_source": "tiktok",
+     "utm_medium": "profil",
+     "utm_campaign": "koprublok_profile"
+    },
+    "ig_yorum": {
+     "url": "https://play.google.com/store/apps/details?id=com.bbs.koprublok&referrer=utm_source%3Dinstagram%26utm_medium%3Dyorum%26utm_campaign%3Dkoprublok_yorum",
+     "utm_source": "instagram",
+     "utm_medium": "yorum",
+     "utm_campaign": "koprublok_yorum"
+    },
+    "yt_yorum": {
+     "url": "https://play.google.com/store/apps/details?id=com.bbs.koprublok&referrer=utm_source%3Dyoutube%26utm_medium%3Dyorum%26utm_campaign%3Dkoprublok_yorum",
+     "utm_source": "youtube",
+     "utm_medium": "yorum",
+     "utm_campaign": "koprublok_yorum"
+    }
+   },
+   "ios": {
+    "ig_bio": {
+     "url": null,
+     "ct": "koprublok_profile_ig",
+     "not": "app_store_kimligi_yok(depolarda_ve_herkese_acik_sayfalarda_bulunamadi)"
+    },
+    "yt_kanal": {
+     "url": null,
+     "ct": "koprublok_profile_yt",
+     "not": "app_store_kimligi_yok(depolarda_ve_herkese_acik_sayfalarda_bulunamadi)"
+    },
+    "tt_profil": {
+     "url": null,
+     "ct": "koprublok_profile_tt",
+     "not": "app_store_kimligi_yok(depolarda_ve_herkese_acik_sayfalarda_bulunamadi)"
+    },
+    "ig_yorum": {
+     "url": null,
+     "ct": "koprublok_yorum_ig",
+     "not": "app_store_kimligi_yok(depolarda_ve_herkese_acik_sayfalarda_bulunamadi)"
+    },
+    "yt_yorum": {
+     "url": null,
+     "ct": "koprublok_yorum_yt",
+     "not": "app_store_kimligi_yok(depolarda_ve_herkese_acik_sayfalarda_bulunamadi)"
+    }
+   }
+  },
+  "fuse": {
+   "paket": "com.bbs.fitil",
+   "durum": "yayinda",
+   "app_store_id": null,
+   "android": {
+    "ig_bio": {
+     "url": "https://play.google.com/store/apps/details?id=com.bbs.fitil&referrer=utm_source%3Dinstagram%26utm_medium%3Dbio%26utm_campaign%3Dfuse_profile",
+     "utm_source": "instagram",
+     "utm_medium": "bio",
+     "utm_campaign": "fuse_profile"
+    },
+    "yt_kanal": {
+     "url": "https://play.google.com/store/apps/details?id=com.bbs.fitil&referrer=utm_source%3Dyoutube%26utm_medium%3Dkanal%26utm_campaign%3Dfuse_profile",
+     "utm_source": "youtube",
+     "utm_medium": "kanal",
+     "utm_campaign": "fuse_profile"
+    },
+    "tt_profil": {
+     "url": "https://play.google.com/store/apps/details?id=com.bbs.fitil&referrer=utm_source%3Dtiktok%26utm_medium%3Dprofil%26utm_campaign%3Dfuse_profile",
+     "utm_source": "tiktok",
+     "utm_medium": "profil",
+     "utm_campaign": "fuse_profile"
+    },
+    "ig_yorum": {
+     "url": "https://play.google.com/store/apps/details?id=com.bbs.fitil&referrer=utm_source%3Dinstagram%26utm_medium%3Dyorum%26utm_campaign%3Dfuse_yorum",
+     "utm_source": "instagram",
+     "utm_medium": "yorum",
+     "utm_campaign": "fuse_yorum"
+    },
+    "yt_yorum": {
+     "url": "https://play.google.com/store/apps/details?id=com.bbs.fitil&referrer=utm_source%3Dyoutube%26utm_medium%3Dyorum%26utm_campaign%3Dfuse_yorum",
+     "utm_source": "youtube",
+     "utm_medium": "yorum",
+     "utm_campaign": "fuse_yorum"
+    }
+   },
+   "ios": {
+    "ig_bio": {
+     "url": null,
+     "ct": "fuse_profile_ig",
+     "not": "app_store_kimligi_yok(depolarda_ve_herkese_acik_sayfalarda_bulunamadi)"
+    },
+    "yt_kanal": {
+     "url": null,
+     "ct": "fuse_profile_yt",
+     "not": "app_store_kimligi_yok(depolarda_ve_herkese_acik_sayfalarda_bulunamadi)"
+    },
+    "tt_profil": {
+     "url": null,
+     "ct": "fuse_profile_tt",
+     "not": "app_store_kimligi_yok(depolarda_ve_herkese_acik_sayfalarda_bulunamadi)"
+    },
+    "ig_yorum": {
+     "url": null,
+     "ct": "fuse_yorum_ig",
+     "not": "app_store_kimligi_yok(depolarda_ve_herkese_acik_sayfalarda_bulunamadi)"
+    },
+    "yt_yorum": {
+     "url": null,
+     "ct": "fuse_yorum_yt",
+     "not": "app_store_kimligi_yok(depolarda_ve_herkese_acik_sayfalarda_bulunamadi)"
+    }
+   }
+  },
+  "istaka": {
+   "paket": "com.bbslabs.istaka",
+   "durum": "kapali_test",
+   "app_store_id": null,
+   "android": {},
+   "ios": {},
+   "not": "kapali_test: herkese açık mağaza sayfası yok, bağlantı üretilmedi"
+  }
+ },
+ "ios_pt": "bos"
+}

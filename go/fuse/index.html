@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="referrer" content="no-referrer">
+<title>BBS Labs</title>
+<style>
+body{margin:0;min-height:100vh;display:grid;place-items:center;background:#ffcb3d;color:#14235c;font:400 17px/1.5 system-ui,sans-serif}
+main{width:min(26rem,100% - 32px);padding-block:32px}h1{margin:0 0 8px;font-size:2.1rem;line-height:1.1;letter-spacing:-.02em}
+a.d{display:flex;align-items:center;justify-content:center;min-height:56px;margin-top:12px;border-radius:14px;background:#14235c;color:#fff;font-weight:700;text-decoration:none}
+a.s{display:inline-flex;align-items:center;min-height:48px;margin-top:12px;color:inherit;font-weight:600}a:focus-visible{outline:3px solid #14235c;outline-offset:3px}
+</style>
+</head>
+<body>
+<main><h1 id="b">Mağaza açılıyor</h1><p id="m"></p><div id="d"></div><a class="s" id="g" href="/">BBS Labs uygulamaları</a><noscript><p>Mağaza bağlantıları için BBS Labs uygulamalarına git. Go to BBS Labs apps for store links.</p></noscript></main>
+<!-- Hedefler yalnız /baglantilar.json'dan gelir. İstekten iki anahtar okunur (marka, kaynak), izinli listede yoksa yönlendirme olmaz. Çerez, depolama, sayaç yok. -->
+<script id="mantik">
+// Saf karar işlevi (Node testi bu betiği aynen çalıştırır). cfg: baglantilar.json
+function karar(cfg,marka,k,ua){
+  var g=cfg&&cfg.markalar&&Object.prototype.hasOwnProperty.call(cfg.markalar,marka)?cfg.markalar[marka]:null;
+  if(!g)return {tip:'yok',neden:'marka_tanimsiz'};
+  if(g.durum!=='yayinda')return {tip:'kapali',neden:'kapali_test'};
+  var kk=(cfg.turler||[]).indexOf(k)>=0?k:null;
+  var a=kk&&g.android[kk]?g.android[kk].url:null, i=kk&&g.ios[kk]?g.ios[kk].url:null;
+  // Kaynak yoksa ya da iOS jetonu (pt) boşsa izlemesiz düz mağaza bağlantısı; olcumsuz=true bunu söyler.
+  var ak=g.paket?'https://play.google.com/store/apps/details?id='+encodeURIComponent(g.paket):null;
+  var ik=g.app_store_id?'https://apps.apple.com/app/id'+encodeURIComponent(g.app_store_id):null;
+  var android=a||ak, iphone=i||ik;
+  var ios=/iPhone|iPad|iPod/i.test(ua||''), droid=/Android/i.test(ua||'');
+  var h=droid?android:(ios?iphone:null);
+  var olcumsuz=droid?!a:(ios?!i:false);
+  if(h&&guvenli(h))return {tip:'git',url:h,olcumsuz:olcumsuz};
+  var s=[];if(android&&guvenli(android))s.push({ad:'Google Play',url:android});if(iphone&&guvenli(iphone))s.push({ad:'App Store',url:iphone});
+  return {tip:'sec',secenekler:s};
+}
+// İkinci kilit: yalnız bilinen iki mağaza adresi.
+function guvenli(u){return /^https:\/\/play\.google\.com\/store\/apps\/details\?id=[A-Za-z0-9._]+(&|$)/.test(u)||/^https:\/\/apps\.apple\.com\/app\/id[0-9]+(\?|$)/.test(u);}
+function istek(path,search){
+  var m=/\/go\/([a-z0-9]+)\/?$/.exec(path||'');var p=new URLSearchParams(search||'');
+  return {marka:m?m[1]:(p.get('m')||''),k:p.get('k')||''};
+}
+if(typeof document!=='undefined'){
+  var el=function(i){return document.getElementById(i)};
+  var SAYFA={"conveyor": "conveyor-sort", "etut": "etut", "koprublok": "kopru-blok", "fuse": "fitil", "pythia": "pythia", "istaka": "istaka"};
+  var tr=/^tr/i.test(navigator.language||'tr'),Y=tr?{sec:'Mağazanı seç',kapali:'Henüz yayında değil',yok:'Bağlantı tanınmadı',ka:'Google Play sayfası yayınla birlikte açılacak.',ya:'Bu adres bir uygulamamıza ait değil.',hata:'Şu an açılamadı',ha:'İnternetini kontrol edip sayfayı yenile.',g:'BBS Labs uygulamaları',i:'Uygulamayı gör',ios:'Bu uygulamanın iPhone sürümü yok.'}
+    :{sec:'Choose your store',kapali:'Not released yet',yok:'Link not recognised',ka:'The Google Play page will open at launch.',ya:'This address does not belong to one of our apps.',hata:'Could not open',ha:'Check your connection and reload the page.',g:'BBS Labs apps',i:'See the app',ios:'There is no iPhone version.'};
+  document.documentElement.lang=tr?'tr':'en';if(!tr)el('b').textContent='Opening the store';el('g').textContent=Y.g;el('g').href=tr?'/':'/en/';
+  var is=istek(location.pathname,location.search),ua=navigator.userAgent;
+  if(/Macintosh/.test(ua)&&(navigator.maxTouchPoints||0)>1)ua+=' iPad';
+  if(Object.prototype.hasOwnProperty.call(SAYFA,is.marka)){el('g').textContent=Y.i;el('g').href=(tr?'/':'/en/')+SAYFA[is.marka]+'/';}
+  fetch('/baglantilar.json',{credentials:'omit',cache:'no-cache'}).then(function(r){return r.json()}).then(function(cfg){
+    var r=karar(cfg,is.marka,is.k,ua);
+    if(r.tip==='git'){location.replace(r.url);return;}
+    el('b').textContent=r.tip==='sec'?Y.sec:(r.tip==='kapali'?Y.kapali:Y.yok);
+    el('m').textContent=r.tip==='kapali'?Y.ka:(r.tip==='yok'?Y.ya:(/iPhone|iPad|iPod/.test(ua)?Y.ios:''));
+    (r.secenekler||[]).forEach(function(s){var a=document.createElement('a');a.className='d';a.href=s.url;a.rel='noopener noreferrer';a.textContent=s.ad;el('d').appendChild(a)});
+  }).catch(function(){el('b').textContent=Y.hata;el('m').textContent=Y.ha;});
+}
+</script>
+</body>
+</html>
